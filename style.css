@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero{
+    background-color: #f5f7fA;
+}
+header {
+    background-color: #ffffff;
+    height: 4.5rem ;
+}
+.header-wrapper { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+ }
+.logo {
+    display: flex;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.logo h1 {
+    font-size: 26px;
+}
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    font-family: "inter", sans-serif;
+}
+nav button {
+    background-color: #4caf4f;
+    border: none;
+    cursor: pointer;
+    border-radius: 2.7px;
+    height: 32px;
+    width: 130px;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 18px;
+}
+nav button img {
+    margin-left: 10px;
+}
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 25px;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.left h1 {
+    font-size: 48px;
+    width: 500px;
+    font-family: "inter", sans-serif;
+    color:rgb(65, 64, 64);
+}
+.left p {
+    font-size: 12px;
+    width: 600px;
+    color:rgb(65, 65, 65);
+    font-family: "inter", sans-serif;
+}
+.left h1 span{
+    color: #4caf4f;
+}
+.left button {
+    background-color: #4caf4f;
+    border: none;
+    cursor: pointer;
+    border-radius: 2.7px;
+    height: 32px;
+    width: 130px;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 18px;
+    color:#f0f0f0;
+}
+.right img {
+    width: 350px;
+    height: 500px;
+}
+.services {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 25px;
+}
+.service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: white;
+    width: 300px;
+}
+.service-card img {
+    width: 50px;
+    height: 50px;
+}
+.service-card h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+.service-card p {
+    font-size: 16px;
+    color: #4f4f4f;
+    text-align: center;
+}
+.ser.left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ser.left h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.ser.left p {
+    font-size: 20px;
+    color: #4f4f4f;
+}
+.inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    line-height: 0.8;
+}
+.inner h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.inner p {
+    font-size: 20px;
+    color: #4f4f4f;
+}
+.ser.right img {
+    width: 350px;
+    height: 350px;
+}
+.ser-right {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    gap:50px;
+    transform: scale(0.8);
+}
+.design {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 25px;
+}
+.design .left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}           
+.design .left img {
+    width: 350px;
+    height: 350px;
+}
+.design .right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.design .right h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.design .right p {
+    font-size: 20px;
+    color: #4f4f4f;
+}
+.design .right button {
+    background-color: #4caf4f;
+    border: none;
+    cursor: pointer;
+    border-radius: 2.7px;
+    height: 32px;
+    width: 130px;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 18px;
+}
